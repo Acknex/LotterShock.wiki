@@ -5,6 +5,7 @@ Cryo Room
 Engine Room
 * Rohre aufdrehen
 * Batterie einsetzen (stretch goal)
+* Türe öffnen sich (weil Hauptstrom aktiv)
 
 Dining Hall
 * Empore -> Sprungstiefel -> Am Rundgang ist Keycard
