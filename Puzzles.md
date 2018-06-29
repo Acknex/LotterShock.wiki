@@ -7,6 +7,9 @@ Engine Room
 * Batterie einsetzen (stretch goal)
 * Türe öffnen sich (weil Hauptstrom aktiv)
 
+Biodome
+* Flammenwerfer
+
 Dining Hall
 * Empore -> Sprungstiefel -> Am Rundgang ist Keycard
 
