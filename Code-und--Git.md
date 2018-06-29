@@ -1,6 +1,13 @@
+# Code Guidelines
+
+- DEFINES
+- keine relativen Pfadangaben!! (pragma_path und wdl mit PATH nutzen)
+- Prefixe für Subsysteme
+
 # Framework-Foo
 
-Beispielcode:
+## Beispielcode:
+
 ```c
 // Aktionen mit Großbuchstaben (zur klaren unterscheidung)
 action Eselslerche()
@@ -23,7 +30,11 @@ void eselslerche_update()
     }
 }
 ```
-
+## Skillz
+- `SK_ENTITY_DEAD` (`skill98`)
+- `SK_SUBSYSTEM` (`skill99`)
+- `skill1` - `skill20`: reserved für action config
+- `skill70` - `skill90`: reserved for subsystem
 
 # Ignore config.h
 
