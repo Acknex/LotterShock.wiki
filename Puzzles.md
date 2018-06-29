@@ -1,5 +1,6 @@
 Cryo Room
 * Tür zum Ausgang ist vereist -> braucht Flammenwerfer
+* hier sind die Sprungstiefel, daneben toter Acknexer
 
 Engine Room
 * Rohre aufdrehen
