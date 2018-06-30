@@ -42,6 +42,7 @@ void eselslerche_update()
 - `DEBUG_FRAMEWORK_FASTSTART`: Startet das Spiel direkt ohne Menü oder Splash
 - `DEBUG_LEVEL "mylevel.wmb"`: Wenn gesetzt, wird dieses Level geladen anstelle des `LEVEL_FILE`s
 - `DEBUG_NO_MUSIC`: Schaltet die komplette Musik im Spiel ab
+- `DEBUG_NO_CAPTURE`: Schaltet das Mouse Capturing im Spielmodus ab
 
 #  Ignore config.h
 
