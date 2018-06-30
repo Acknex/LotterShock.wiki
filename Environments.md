@@ -1,5 +1,5 @@
 Lüftungsschleuse
-* Schleusentür
+* Schleusentür (airlock.mdl)
 
 Biodome
 * Kuppel
