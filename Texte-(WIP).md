@@ -70,12 +70,40 @@ Star Lotti: Alright, Let's code, motherfucker.
 
 Acktana: Analysis of this battery reveals that it should have enough power to jumpstart the ion-containment field in order to restart the engine poston-field generator.
 
-Star lotti: In other words: Stick this into the engine and press the big red button?
+Star lotti: In other words: Stick it into the engine and press the big red button?
 
 Acktana: Yes, that would be another way to say it. You imbecile.
 
 # Part 2
 
+{Insert battery into engine}
 
+Star Lotti: I've got the power! Acktana, how's it lookin'?
+
+Acktana: That seems to have done it. Main power is coming back online... Connecting to ship information system, stand by.... Power is go. Engines are go. Lavatories are go. Life support is go. Gravity generators are online. Server systems are offline.
+
+Star lotti: That's strange, why are the servers offline?
+
+Acktana: System information shows that the servers are powered independently. There seems to be a higher power draw than usual. It would be impossible to know why, until I get a good look at the servers.
+
+Star lotti: Let's get you there then!
+
+Acktana: Powering up the generators seems to have opened up some additional doors. That should help. . . . . You're welcome.
+
+{Finding the Flamethrower}
+
+Star Lotti: This should help with the frozen door.
+
+{Finding Jetpackl/Jumpboots}
+
+Acktana: This is a prototype Silverman-Stolipin Gravity Assist module!
+
+Star Lotti: What's it do?
+
+Acktana: Jump high and hover.
+
+Star Lotti: So it's a Jetpack?
+
+Acktana: Yes, it's a Jetpack.
 
 # Part 3
