@@ -26,7 +26,7 @@ Dining Hall
 * Colaautomat
 
 Crew Quarters
-* Bunk Bed
+* Bunk Bed (beds.mdl)
 * Spind
 * Truhe
 
