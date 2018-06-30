@@ -40,6 +40,7 @@ void eselslerche_update()
 
 - `DEBUG`: Schaltet `default.c` an
 - `DEBUG_FRAMEWORK_FASTSTART`: Startet das Spiel direkt ohne Menü oder Splash
+- `DEBUG_LEVEL "mylevel.wmb"`: Wenn gesetzt, wird dieses Level geladen anstelle des `LEVEL_FILE`s
 
 # Ignore config.h
 
