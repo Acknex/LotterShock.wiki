@@ -43,6 +43,7 @@ void eselslerche_update()
 - `DEBUG_LEVEL "mylevel.wmb"`: Wenn gesetzt, wird dieses Level geladen anstelle des `LEVEL_FILE`s
 - `DEBUG_NO_MUSIC`: Schaltet die komplette Musik im Spiel ab
 - `DEBUG_NO_CAPTURE`: Schaltet das Mouse Capturing im Spielmodus ab
+- `FRAMEWORK_NO_POSTPROCESS`: Schaltet Postprocessing und Effekte ab
 
 #  Ignore config.h
 
