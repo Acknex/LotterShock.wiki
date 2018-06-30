@@ -52,4 +52,4 @@ Waste Recycling
 * Kisten
 * Kranarm
 * Container
-* Silos
+* Silos (waste_silo.mdl + waste_silo_tall.mdl)
