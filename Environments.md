@@ -1,5 +1,7 @@
-Lüftungsschleuse
+Allgemeiner Technikkram
 * Schleusentür (airlock.mdl)
+* Türschloss (keylock_hull.mdl + keypadkeyX.mdl)
+
 
 Biodome
 * Kuppel
@@ -21,7 +23,7 @@ Halls
 Dining Hall
 * Tische
 * Stühle
-* Tablett
+* Tablett (foodtablet.mdl)
 * Essenreste
 * Colaautomat
 
@@ -36,16 +38,18 @@ Server Room
 * Schläuche
 
 Cryo Room
-* aufgehangenes Fleisch
+* aufgehangenes Fleisch (fleshX.mdl)
 * Regale
 
 Power Core
 * Core
 * Schläuche
-* Terminals
+* Terminals (terminal.mdl + terminalscreen.mdl)
 
 Waste Recycling
 * Tonnen
 * Säure
 * Kisten
 * Kranarm
+* Container
+* Silos
