@@ -107,3 +107,31 @@ Star Lotti: So it's a Jetpack?
 Acktana: Yes, it's a Jetpack.
 
 # Part 3
+
+{Server room enter first time}
+
+Acktana: There's the terminal there at the end. Get me there and I'll take look.
+
+{Server use first time}
+
+Acktana: Connecting... [modem sounds] It seems that the Patchnotes was working on digitization prior to the incident, and when it arrived they uploaded the crew into the computer to escape the Unity Union boarding party. Power requirements for the system increased exponentially with this many people. The system is running on a low power mode. Until we can get it back up, I can't get you any more information.
+
+Star lotti: Start the generator and talk to the computer people, got it.
+
+# Part 4
+
+{Power core boot}
+
+Acktana: Power core output stable at 1.21 Gigawatts. Servers are resuming operation now. Take me back.
+
+Star lotti: You got it babe.
+
+{Server terminal}
+
+Acktana: [Modem sounds] .... This is terrible. Apparently immediately after uploading themselves, they got attacked by a computer virus by the Unity union. They deployed countermeasures.... something called the... Guardian System? It defeated the Unity Union Virus, but it also trapped them in nullpointer space.
+
+Star Lotti: Anything we can do?
+
+Acktana: Jack in, turn off the Guardian and jack out?
+
+Star lotti: Alright! Let's jack in, kill that jack-off and jack out!
