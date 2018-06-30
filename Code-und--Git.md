@@ -36,6 +36,11 @@ void eselslerche_update()
 - `skill1` - `skill20`: reserved für action config
 - `skill70` - `skill90`: reserved for subsystem
 
+# Debug Configs (`config.h`)
+
+- `DEBUG`: Schaltet `default.c` an
+- `DEBUG_FRAMEWORK_FASTSTART`: Startet das Spiel direkt ohne Menü oder Splash
+
 # Ignore config.h
 
 https://stackoverflow.com/questions/24983762/git-ignore-local-file-changes/24983863
