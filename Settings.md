@@ -1,4 +1,6 @@
-Default:
+File Path: `%APPDATA%\AckCon\2018\settings.ini`
+
+Contents:
 ```ini
 [Game]
 fps_limit=60
