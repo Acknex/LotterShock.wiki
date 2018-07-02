@@ -14,4 +14,7 @@ fullscreen=0
 
 [Audio]
 volume=100
+
+[Input]
+sensitivity=20
 ```
