@@ -6,3 +6,7 @@ action environ_engine_terminal();
 
 ## Winkelberechnungen:
 mit ang() und anschließender Differenzberechnung baut man sich diverse "deadlocks ein". daher am besten ang_diff() verwenden. Der aus ang_diff resultierende Winkel ist noch nicht normalisiert, benötigt dann also ein ang().
+
+## Entities spawnen:
+Der plötzliche Spawn mehrerer Entities kann zu einmaligem Ruckeln führen, da erst von Platte geladen muss.
+Mit preload_mode und ent_preload arbeiten, oder dafür sorgen, dass im ersten Frame einmal alles sichtbar ist.
