@@ -10,3 +10,6 @@ mit ang() und anschließender Differenzberechnung baut man sich diverse "deadloc
 ## Entities spawnen:
 Der plötzliche Spawn mehrerer Entities kann zu einmaligem Ruckeln führen, da erst von Platte geladen muss.
 Mit preload_mode und ent_preload arbeiten, oder dafür sorgen, dass im ersten Frame einmal alles sichtbar ist.
+
+## Decals platzieren:
+Für den c_trace zur Positionsermittlung muss SCAN_TEXTURE gesetzt sein.
