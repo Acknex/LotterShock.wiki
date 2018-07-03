@@ -16,7 +16,7 @@ Shit!
 
 I lost my Keycard again! This is the 2nd time this week! I accidentally dropped it into one of the garbage chutes. Lotter knows where it ended up at. The captain's gonna be so mad. I can probably kiss that promotion goodbye.
 
-# Dr. Horstmann
+# Dr. Horstmann (done)
 
 ## 1
 
@@ -38,7 +38,7 @@ The guys from the engine room asked if they could store their spare batteries so
 
 Everyone is so preoccupied with doing crazy science, they don't even notice the ship falling apart around them! This was supposed to be a state of the art vessel and now we have got exploding demon abominations running around and creepy flying eyeballs and coolant leaks all over the place! The guys in engineering promised to make me a flamethrower so we can get back into the cryo room but they had to give it to the Frankenstein scientists first to deal with their explosive monster problem. Now we have 3 dead interns and we still can't get into the meat storage. Idiots.
 
-# Cpt. Kappes
+# Cpt. Kappes (done)
 
 This is great! Who knew that being captain of a space ship was this easy? I just hang out in the bridge all day and vaguely point in the direction I want to go and then we go there. This is awesome. I don't understand what everyone is complaining about! We are in SPACE! In. Friggin'. Space.
 
