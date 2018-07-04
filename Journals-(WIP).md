@@ -20,7 +20,7 @@ I lost my Keycard again! This is the 2nd time this week! I accidentally dropped 
 
 ## 1
 
-Infusing the Donkey-Lark DNA with Nitroglycerine might have been a bad idea. The little buggers seem to have developed some... explosive tendencies. Whenever they get excited or agitated they violently explode. We've already lost 3 interns trying to feed them. I will have to look into reinforcing the cages lest they blow their way free. If they get loose, we'll have big problem on our hands.
+Infusing the Donkey-Lark DNA with Nitroglycerine might have been a bad idea. These little buggers seem to have developed some... explosive tendencies. Whenever they get excited or agitated they violently explode. We've already lost 3 interns trying to feed them. I will have to look into reinforcing the cages lest they blow their way free. If they get loose, we'll have big problems on our hands.
 
 ## 2
 
@@ -28,11 +28,11 @@ On second thought, maybe giving eyeballs some brains and an antigravity drive mi
 
 ## 3
 
-Look, I'm not going to stand around and say that giving those robots swords for arms was my best idea. But we can all agree on at least one thing: They look pretty, frickin' cool. And aside from that whole "homicidal attitude problem", they have pretty much filled every checkbox we set out for this project... Well except for their tendency to get stuck in railings and behind chest-high obstacles. But other than that, complete success!
+Look, I'm not going to stand around and say that giving those robots swords for arms was my best idea. But we can all agree on at least one thing: They look pretty, frickin' cool. And aside from that whole "homicidal attitude problem", they have pretty much filled every checkbox we set out for this project... Well, except for their tendency to get stuck in railings and behind chest-high obstacles. But other than that, complete success!
 
 ## 4
 
-My colleagues from the university will be sooo jealous! I just spent the last 2 weeks re-coding the entire Öhler-Poston Engine Control System so that it can run on a Commodore 64. Yes, you heard that right. Commodore. 64. Amazing huh? Sometimes I even amaze myself! Additional plus: More computers for the digitization project! Dr. Pohl asked me where I got those computers from. I said "It's a secret". The secret you ask? They used to run the Engine Control System. Ripped 'em right out. Put the Commodore 64 in there. Works just as well. And to think that they say I'm crazy!
+My colleagues from university will be sooo jealous! I just spent the last 2 weeks re-coding the entire Öhler-Poston Engine Control System so that it can run on a Commodore 64. Yes, you heard right. Commodore. 64. Amazing, huh? Sometimes I even amaze myself! Additional plus: More computers for the digitization project! Dr. Pohl asked me where I got those computers from. I said "It's a secret". The secret you ask? They used to run the Engine Control System. Ripped 'em right out. Put the Commodore 64 in there. Works just as well. And to think that they say I'm crazy!
 
 # Dr. Pohl
 
