@@ -100,11 +100,11 @@ Acktana: This is a prototype Silverman-Stolipin Gravity Assist module!
 
 Star Lotti: What's it do?
 
-Acktana: Jump high and hover.
+Acktana: Perform a mid-air jump
 
-Star Lotti: So it's a Jetpack?
+Star Lotti: So... double jumping?
 
-Acktana: Yes, it's a Jetpack.
+Acktana: Yes, "double jumping".
 
 # Part 3
 
