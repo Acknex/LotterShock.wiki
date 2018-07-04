@@ -40,7 +40,7 @@ New research into the Real Life Compiler have netted us some great results. We f
 
 # Lt. Cmdr. Daumann
 
-The guys from the engine room asked if they could store their spare batteries somewhere. "Why not store them in the engine room?" I asked. "Because there is no storage room in the engine room!" they say. Just chuck it in the corner! Why can't they just keep their engine stuff with the engines?! Anyway, the chef's said they can keep it in their storage closet. Because THAT makes sense.... Not!
+The guys from the engine room asked if they could store their spare batteries somewhere. "Why not store them in the engine room?" I asked. "Because there is no storage room in the engine room!" they say. Just chuck it in the corner! Why can't they just keep their engine stuff with the engines?! Anyway, the chefs said they can keep it in their storage closet. Because THAT makes sense.... Not!
 
 # Lt. Trümpler
 
