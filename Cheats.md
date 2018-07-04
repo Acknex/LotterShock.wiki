@@ -6,6 +6,6 @@ Den Cheat einfach direkt im Spiel eintippen:
 | `iddqd`      | Unsterblichkeit                         |
 | `idfa`       | Alle Waffen freischalten                |
 | `idkfa`      | Alle Waffen und keys, Engines aktiviert |
-| `idfa`       | Alle Gegner sterben                     |
+| `idkill`     | Alle Gegner sterben                     |
 | `idfly`      | No-Clip-Modus (Durch Wände gehen)       |
 | `idnoclip`   | Gegner sind durch Wände sichtbar        |
