@@ -8,13 +8,13 @@ I hope I can make friends here. I miss my family.
 
 ## 1
 
-Drats. I think I might have lost my keycard somewhere. Last I remember, I had it somewhere at dinner time, but I looked everywhere and couldn't find it. I think it might be easier if I just request a new one. I'm gonna need to get a new one anyway since my promotion.
+Ok. So... you know that upper section in the mess hall? Yeah that one you can't actually get to. - WHO designs a starship like that? Why have it up there? It makes no sense!! -- Anyway, I threw my keycard up there, just for fun, I thought I could just climb up there and get it back. I couldn't. I think it might be easier if I just request a new one. I'm gonna need to get a new one anyway since my promotion.
 
 ## 2
 
 Shit!
 
-I lost my Keycard again! This is the 2nd time this week! I accidentally dropped it into one of the garbage chutes. Lotter knows where it ended up at. The captain's gonna be so mad. I can probably kiss that promotion goodbye.
+I lost my Keycard again! For the 2nd time this week! I accidentally dropped it into one of the garbage chutes. And by accidentally I mean accidentally. I was going to throw away a candy bar wrapper in my right hand but dropped the keycard in my left hand instead. Who knows where it ended up at. I sure as hell am not going to go look for it in Waste Recycling! Have you seen the place? I'm not even sure why they have radioactive barrels there, but no way in hell am I risking cancer for a keycard. The captain's gonna be so mad though.... I can probably kiss that promotion goodbye. *sigh* Back to Lieutenant again...
 
 # Dr. Horstmann (done)
 
@@ -28,15 +28,15 @@ On second thought, maybe giving eyeballs some brains and an antigravity drive mi
 
 ## 3
 
-Look, I'm not going to stand around and say that giving those robots swords for arms was my best idea. But we can all agree on at least one thing: They look pretty, frickin' cool. And aside from that whole "homicidal attitude problem", they have pretty much filled every checkbox we set out for this project... Well, except for their tendency to get stuck in railings and behind chest-high obstacles. But other than that, complete success!
+Look, I'm not going to stand around and pretend that giving those robots swords for arms was my best idea. But we can all agree on at least one thing: They look pretty, frickin' cool. And aside from that whole "homicidal attitude problem", they have pretty much filled every checkbox we set out for this project... Well, except for their tendency to get stuck in railings and behind chest-high obstacles. But other than that, complete success!
 
 ## 4
 
-My colleagues from university will be sooo jealous! I just spent the last 2 weeks re-coding the entire Öhler-Poston Engine Control System so that it can run on a Commodore 64. Yes, you heard right. Commodore. 64. Amazing, huh? Sometimes I even amaze myself! Additional plus: More computers for the digitization project! Dr. Pohl asked me where I got those computers from. I said "It's a secret". The secret you ask? They used to run the Engine Control System. Ripped 'em right out. Put the Commodore 64 in there. Works just as well. And to think that they say I'm crazy!
+My colleagues from university will be sooo jealous! I just spent the last 2 weeks re-coding the entire Öhler-Poston Engine Control System so that it can run on a Commodore 64. Yes, you heard right. Commodore. 64. Amazing, huh? Sometimes I even amaze myself! Additional plus: More computers for the digitization project! Dr. Pohl asked me where I got those computers from. I said "It's a secret". Between you and me? They used to run the Engine Control System. Ripped 'em right out. Put the Commodore 64 in there. Works just as well. And to think that they say I'm crazy!
 
 # Dr. Pohl
 
-New research into the Real Life Compiler have netted us some great results. We finally cracked some of the chinese documentation on this tech. Yes we stole it, whatever. Science marches on. We think we might be able to apply the principles to an entire person!
+New research into the Real Life Compiler has netted us some great results. We finally cracked some of the chinese documentation on this tech. Yes we stole it, whatever. Science marches on. We think we might be able to apply the principles to an entire person!
 
 # Lt. Cmdr. Daumann
 
