@@ -26,6 +26,14 @@ Infusing the Donkey-Lark DNA with Nitroglycerine might have been a bad idea. The
 
 On second thought, maybe giving eyeballs some brains and an antigravity drive might also not have been the greatest move. But to be fair, how could we know what was going to happen. Maybe we can apply this tech for espionage or something.
 
+## 3
+
+Look, I'm not going to stand around and say that giving those robots swords for arms was my best idea. But we can all agree on at least one thing: They look pretty, frickin' cool. And aside from that whole "homicidal attitude problem", they have pretty much filled every checkbox we set out for this project... Well except for their tendency to get stuck in railings and behind chest-high obstacles. But other than that, complete success!
+
+## 4
+
+My colleagues from the university will be sooo jealous! I just spent the last 2 weeks re-coding the entire Öhler-Poston Engine Control System so that it can run on a Commodore 64. Yes, you heard that right. Commodore. 64. Amazing huh? Sometimes I even amaze myself! Additional plus: More computers for the digitization project! Dr. Pohl asked me where I got those computers from. I said "It's a secret". The secret you ask? They used to run the Engine Control System. Ripped 'em right out. Put the Commodore 64 in there. Works just as well. And to think that they say I'm crazy!
+
 # Dr. Pohl
 
 New research into the Real Life Compiler have netted us some great results. We finally cracked some of the chinese documentation on this tech. Yes we stole it, whatever. Science marches on. We think we might be able to apply the principles to an entire person!
