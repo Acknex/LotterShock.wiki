@@ -16,3 +16,8 @@ Für den c_trace zur Positionsermittlung muss SCAN_TEXTURE gesetzt sein.
 
 ## WED kann kein texture sharing
 Der WED lädt für JEDES model die textur einzeln in den speicher, auch wenn diese als extern und/oder als shared markiert ist. Wenn man viele modelle mit einer großen Atlas map hat geht der WED dann irgendwann einfach nicht mehr.
+
+## Erstellen von Panels
+`hud_weapon_icon[WEAPON_SWORD-1] = pan_create("bmap = label_sword.png;",2);`
+Das kapieren weder Publisher noch Resourcer. Hier muss ein pragma_bind dazu.
+`#define PRAGMA_BIND "label_sword.png"`
