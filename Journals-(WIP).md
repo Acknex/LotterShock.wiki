@@ -4,7 +4,7 @@ This is only my 3rd Tour with the Patchnotes but it doesn't seem to get any less
 The Science guys are working on some out of this world computer stuff. Don't understand a word of it.
 I hope I can make friends here. I miss my family.
 
-# Sgt. Queisner
+# Lt. Cmdr. Queisner
 
 ## 1
 
@@ -14,7 +14,7 @@ Ok. So... you know that upper section in the mess hall? Yeah that one you can't 
 
 Shit!
 
-I lost my Keycard again! For the 2nd time this week! I accidentally dropped it into one of the garbage chutes. And by accidentally I mean accidentally. I was going to throw away a candy bar wrapper in my right hand but dropped the keycard in my left hand instead. Who knows where it ended up at. I sure as hell am not going to go look for it in Waste Recycling! Have you seen the place? I'm not even sure why they have radioactive barrels there, but no way in hell am I risking cancer for a keycard. The captain's gonna be so mad though.... I can probably kiss that promotion goodbye. *sigh* Back to Lieutenant again...
+I lost my Keycard again! For the 2nd time this week! I accidentally dropped it into one of the garbage chutes. And by accidentally I mean accidentally. I was going to throw away a candy bar wrapper in my right hand but dropped the keycard in my left hand instead. Who knows where it ended up at. I sure as hell am not going to go look for it in Waste Recycling! Have you seen the place? I'm not even sure why they have radioactive barrels there, but no way in hell am I risking cancer for a keycard. The captain's gonna be so mad though.... I can probably kiss that promotion goodbye. *sigh* Back to simple Lieutenant again...
 
 # Dr. Horstmann (done)
 
@@ -38,11 +38,11 @@ My colleagues from university will be sooo jealous! I just spent the last 2 week
 
 New research into the Real Life Compiler has netted us some great results. We finally cracked some of the chinese documentation on this tech. Yes we stole it, whatever. Science marches on. We think we might be able to apply the principles to an entire person!
 
-# Lt. Cmdr. Daumann
+# Cmdr. Daumann
 
 The guys from the engine room asked if they could store their spare batteries somewhere. "Why not store them in the engine room?" I asked. "Because there is no storage room in the engine room!" they say. Just chuck it in the corner! Why can't they just keep their engine stuff with the engines?! Anyway, the chefs said they can keep it in their storage closet. Because THAT makes sense.... Not!
 
-# Lt. Trümpler
+# Lt. Cmdr. Trümpler
 
 Everyone is so preoccupied with doing crazy science, they don't even notice the ship falling apart around them! This was supposed to be a state of the art vessel and now we have got exploding demon abominations running around and creepy flying eyeballs and coolant leaks all over the place! The guys in engineering promised to make me a flamethrower so we can get back into the cryo room but they had to give it to the Frankenstein scientists first to deal with their explosive monster problem. Now we have 3 dead interns and we still can't get into the meat storage. Idiots.
 
@@ -52,7 +52,7 @@ This is great! Who knew that being captain of a space ship was this easy? I just
 
 Yeah maybe we have some science experiments gone wrong, but who cares?! We'll ship them off to the military, I'm sure they can come up with some use for them.
 
-# Pvt. Schwarz
+# Ensign Schwarz
 
 ## 1
 
