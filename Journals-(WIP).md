@@ -16,7 +16,7 @@ Shit!
 
 I lost my Keycard again! For the 2nd time this week! I accidentally dropped it into one of the garbage chutes. And by accidentally I mean accidentally. I was going to throw away a candy bar wrapper in my right hand but dropped the keycard in my left hand instead. Who knows where it ended up at. I sure as hell am not going to go look for it in Waste Recycling! Have you seen the place? I'm not even sure why they have radioactive barrels there, but no way in hell am I risking cancer for a keycard. The captain's gonna be so mad though.... I can probably kiss that promotion goodbye. *sigh* Back to simple Lieutenant again...
 
-# Dr. Horstmann (done)
+# Dr. Schwarzfeuer (done)
 
 ## 1
 
