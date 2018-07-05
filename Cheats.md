@@ -9,4 +9,4 @@ Den Cheat einfach direkt im Spiel eintippen:
 | `idkill`     | Alle Gegner sterben                     |
 | `idfly`      | No-Clip-Modus (Durch Wände gehen)       |
 | `idnoclip`   | Gegner sind durch Wände sichtbar        |
-| `idsepuku`   | Selbstmord                              |
+| `idseppuku`   | Selbstmord                              |
