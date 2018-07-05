@@ -34,7 +34,7 @@ Look, I'm not going to stand around and pretend that giving those robots swords 
 
 My colleagues from university will be sooo jealous! I just spent the last 2 weeks re-coding the entire Öhler-Poston Engine Control System so that it can run on a Commodore 64. Yes, you heard right. Commodore. 64. Amazing, huh? Sometimes I even amaze myself! Additional plus: More computers for the digitization project! Dr. Pohl asked me where I got those computers from. I said "It's a secret". Between you and me? They used to run the Engine Control System. Ripped 'em right out. Put the Commodore 64 in there. Works just as well. And to think that they say I'm crazy!
 
-# Dr. Pohl
+# Dr. Pohl (done)
 
 New research into the Real Life Compiler has netted us some great results. We finally cracked some of the chinese documentation on this tech. Yes we stole it, whatever. Science marches on. We think we might be able to apply the principles to an entire person!
 
@@ -52,7 +52,7 @@ This is great! Who knew that being captain of a space ship was this easy? I just
 
 Yeah maybe we have some science experiments gone wrong, but who cares?! We'll ship them off to the military, I'm sure they can come up with some use for them.
 
-# Ensign Schwarz
+# Ensign Schwarz (done)
 
 ## 1
 
