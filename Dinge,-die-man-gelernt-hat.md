@@ -1,3 +1,7 @@
+## Meta:
+
+Wieder mal viel zu groß gedacht. Auf der einen Seite sind total coole Features drin wie 4 Waffen, Lotter-Kugel-Modus, etc. aber das Spiel als solches funktioniert nach dem WE noch gar nicht. Weder Spielerführung noch Logik. Vermutlich hätten wir 3 statt 8 Räume bauen sollen (diese dafür dann einzigartiger, damit man sich gut zurechtfindet) und direkt von Anfang an sehr darauf bedacht sein, dass die Logik (Türen, Keycards, etc) functioniert bevor man andere coole Features einbaut.
+
 ## Zu lange Funktionsnamen:
 ```c
 // Ist zu lang und kann nicht von einem WMB-Level assigned werden:
