@@ -45,6 +45,7 @@ void eselslerche_update()
 - `DEBUG_NO_CAPTURE`: Schaltet das Mouse Capturing im Spielmodus ab
 - `FRAMEWORK_NO_POSTPROCESS`: Schaltet Postprocessing und Effekte ab
 - `DEBUG_NO_ESCAPE_QUIT`:  Schaltet mit aktiviertem `DEBUG`-Flag das Beenden via Escape aus
+- `DEBUG_UI_PATHS`: Zeigt im UI die eingestellten Navigationspfade an
 
 #  Ignore config.h
 
