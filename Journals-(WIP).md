@@ -1,4 +1,4 @@
-# Lt. Woll
+# Lt. Woll (done)
 
 This is only my 3rd Tour with the Patchnotes but it doesn't seem to get any less crazy around here.
 The Science guys are working on some out of this world computer stuff. Don't understand a word of it.
@@ -38,7 +38,7 @@ My colleagues from university will be sooo jealous! I just spent the last 2 week
 
 New research into the Real Life Compiler has netted us some great results. We finally cracked some of the chinese documentation on this tech. Yes we stole it, whatever. Science marches on. We think we might be able to apply the principles to an entire person!
 
-# Cmdr. Daumann
+# Cmdr. Daumann (done)
 
 The guys from the engine room asked if they could store their spare batteries somewhere. "Why not store them in the engine room?" I asked. "Because there is no storage room in the engine room!" they say. Just chuck it in the corner! Why can't they just keep their engine stuff with the engines?! Anyway, the chefs said they can keep it in their storage closet. Because THAT makes sense.... Not!
 
