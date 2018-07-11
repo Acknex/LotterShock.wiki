@@ -46,6 +46,7 @@ void eselslerche_update()
 - `FRAMEWORK_NO_POSTPROCESS`: Schaltet Postprocessing und Effekte ab
 - `DEBUG_NO_ESCAPE_QUIT`:  Schaltet mit aktiviertem `DEBUG`-Flag das Beenden via Escape aus
 - `DEBUG_UI_PATHS`: Zeigt im UI die eingestellten Navigationspfade an
+- `DEBUG_PEACEFUL`: Löscht alle Gegner ohne irgendwelche Todes-Animationen
 
 #  Ignore config.h
 
