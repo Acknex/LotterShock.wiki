@@ -1,4 +1,5 @@
 **Die Cheats wurden angepasst (und entsprechen jetzt auch dem Vorbild)**
+
 Den Cheat einfach direkt im Spiel eintippen:
 
 | Cheat        | Effekt                                  |
