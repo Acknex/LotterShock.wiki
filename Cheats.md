@@ -9,4 +9,5 @@ Den Cheat einfach direkt im Spiel eintippen:
 | `idkill`     | Alle Gegner sterben                     |
 | `idfly`      | No-Clip-Modus (Durch Wände gehen)       |
 | `idnoclip`   | Gegner sind durch Wände sichtbar        |
-| `idseppuku`   | Selbstmord                              |
+| `idseppuku`  | Selbstmord                              |
+| `idretro`    | Retro-Modus freischalten & aktivieren   |
