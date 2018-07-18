@@ -18,14 +18,14 @@ Mit preload_mode und ent_preload arbeiten, oder dafür sorgen, dass im ersten Fr
 ## Decals platzieren:
 Für den c_trace zur Positionsermittlung muss SCAN_TEXTURE gesetzt sein.
 
-## WED kann kein texture sharing
+## WED kann kein texture sharing:
 Der WED lädt für JEDES model die textur einzeln in den speicher, auch wenn diese als extern und/oder als shared markiert ist. Wenn man viele modelle mit einer großen Atlas map hat geht der WED dann irgendwann einfach nicht mehr.
 
-## Erstellen von Panels
+## Erstellen von Panels:
 `hud_weapon_icon[WEAPON_SWORD-1] = pan_create("bmap = label_sword.png;",2);`
 Das kapieren weder Publisher noch Resourcer. Hier muss ein pragma_bind dazu.
 `#define PRAGMA_BIND "label_sword.png"`
 
-## Skydomes
+## Skydomes (und andere Layer Entities):
 Layer Entities werden mit dem Laden eines neuen Levels nicht ordentlich entfernt. Die bleiben im neuen Level bestehen, allerdings wird deren Textur sehr wohl entfernt - und somit irgendeine falsche Textur verwendet.
-Lösung: Vor dem Laden eines neuen Levels, explizit per ptr_remove() alle Layer Entities killen.
+Lösung: Vor dem Laden eines neuen Levels explizit per ptr_remove() alle Layer Entities killen.
