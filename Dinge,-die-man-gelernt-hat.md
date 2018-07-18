@@ -25,3 +25,7 @@ Der WED lädt für JEDES model die textur einzeln in den speicher, auch wenn die
 `hud_weapon_icon[WEAPON_SWORD-1] = pan_create("bmap = label_sword.png;",2);`
 Das kapieren weder Publisher noch Resourcer. Hier muss ein pragma_bind dazu.
 `#define PRAGMA_BIND "label_sword.png"`
+
+## Skydomes
+Layer Entities werden mit dem Laden eines neuen Levels nicht ordentlich entfernt. Die bleiben im neuen Level bestehen, allerdings wird deren Textur sehr wohl entfernt - und somit irgendeine falsche Textur verwendet.
+Lösung: Vor dem Laden eines neuen Levels, explizit per ptr_remove() alle Layer Entities killen.
