@@ -12,3 +12,4 @@ Den Cheat einfach direkt im Spiel eintippen:
 | `idnoclip`   | Gegner sind durch Wände sichtbar        |
 | `idseppuku`  | Selbstmord                              |
 | `idretro`    | Retro-Modus freischalten & aktivieren   |
+| `idinvis`    | Unsichtbarkeit, Gegner ignorieren den Spieler |
